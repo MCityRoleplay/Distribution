@@ -6,7 +6,11 @@
     "icon": "https://mcityroleplay.github.io/Distribution/logo.png",
     "address": "MCityDev.exaroton.me",
     "mainServer": true,
-    "autoconnect": true
+    "autoconnect": true,
+    "javaOptions": {
+      "supported": "21.x",
+      "suggestedMajor": 21
+    }
   },
   "neoforge": {
     "version": "21.1.269"

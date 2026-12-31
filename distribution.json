@@ -17,6 +17,10 @@
       "minecraftVersion": "1.21.1",
       "mainServer": true,
       "autoconnect": true,
+      "javaOptions": {
+        "supported": "21.x",
+        "suggestedMajor": 21
+      },
       "modules": [
         {
           "id": "net.neoforged:neoforge:21.1.269:installer",
