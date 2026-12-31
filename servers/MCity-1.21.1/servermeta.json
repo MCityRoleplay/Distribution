@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "name": "MCity",
+    "description": "MCity NeoForge 1.21.1",
+    "icon": "https://mcityroleplay.github.io/Distribution/logo.png",
+    "address": "MCityDev.exaroton.me",
+    "mainServer": true,
+    "autoconnect": true
+  },
+  "neoforge": {
+    "version": "21.1.269"
+  },
+  "untrackedFiles": []
+}
