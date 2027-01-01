@@ -852,14 +852,14 @@
           }
         },
         {
-          "id": "generated.forgemod:authlogic:0.0.5-mcity.1+1.21.1@jar",
+          "id": "generated.forgemod:authlogic:0.0.5-mcity.3+1.21.1@jar",
           "name": "AuthLogic (MCity build)",
           "type": "ForgeMod",
           "artifact": {
-            "size": 143553,
-            "url": "https://mcityroleplay.github.io/Distribution/servers/MCity-1.21.1/forgemods/required/auth-logic-0.0.5-mcity.1+1.21.1-neoforge.jar",
-            "MD5": "1b5ea6340fec42d62600a776277c96e8",
-            "SHA256": "20cf0c9a5be1118269b40fe452ff5112d2e2172d3fda68dcc9cdde7f1f797d64"
+            "size": 156279,
+            "MD5": "31b3b16a8001f780a049d153f41fb6c7",
+            "url": "https://mcityroleplay.github.io/Distribution/servers/MCity-1.21.1/forgemods/required/auth-logic-0.0.5-mcity.3+1.21.1-neoforge.jar",
+            "SHA256": "cd324c16b56535e9b7197d51c8c4caa8e840aaf06bb9c636c0e34a29a7b1ac8a"
           }
         },
         {
