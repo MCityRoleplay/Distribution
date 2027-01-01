@@ -874,14 +874,14 @@
           }
         },
         {
-          "id": "generated.forgemod:mcity:0.7.0@jar",
+          "id": "generated.forgemod:mcity:0.8.0@jar",
           "name": "MCity",
           "type": "ForgeMod",
           "artifact": {
-            "size": 29379835,
-            "url": "https://mcityroleplay.github.io/Distribution/servers/MCity-1.21.1/forgemods/required/mcity-1.21.1-0.7.0.jar",
-            "MD5": "04c33bc11a55da7131e9a04fce806798",
-            "SHA256": "c8e55f06580ab9cbe6633d51f0ba675c6b4090a36ded82e6e6f3005010edd3bd"
+            "size": 29511396,
+            "MD5": "fb5bb9d3a6824f0d4ff89b212cbd7570",
+            "url": "https://mcityroleplay.github.io/Distribution/servers/MCity-1.21.1/forgemods/required/mcity-1.21.1-0.8.0.jar",
+            "SHA256": "9e7801b43228c35cefaf6d3fe2c9b8f376b8ae74308d6e5526dd9aa437cd4e0e"
           }
         }
       ]
