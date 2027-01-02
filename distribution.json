@@ -883,6 +883,17 @@
             "url": "https://mcityroleplay.github.io/Distribution/servers/MCity-1.21.1/forgemods/required/mcity-1.21.1-0.9.0.jar",
             "SHA256": "f472769c0ad177c49f5b1fdf56caf9035f284a76c39a4a3533f3e91da09e0a7b"
           }
+        },
+        {
+          "id": "generated.forgemod:voicechat:1.21.1-2.6.27@jar",
+          "name": "Simple Voice Chat",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4936802,
+            "MD5": "371c17cd4f2fd13edf2df50f26a18f0f",
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/iR08ksVF/voicechat-neoforge-1.21.1-2.6.27.jar",
+            "SHA256": "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df"
+          }
         }
       ]
     }
